@@ -1,0 +1,131 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-new-single-page-chocolate-day-surprise-experience-as-a-counter-driven-slideshow-8-slides-total-in-the-react-frontend-where-a-single-numeric-state-controls-which-slide-is-shown-and-advances-sequentially-when-the-user-clicks-a-button",
+      "featureTitle": "Create a new single-page \"Chocolate Day\" surprise experience as a counter-driven slideshow (8 slides total) in the React frontend, where a single numeric state controls which slide is shown and advances sequentially when the user clicks a button.",
+      "files": [
+        "frontend/src/pages/ChocolateDayPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-slide-1-welcome-for-the-chocolate-day-page-display-the-message-happy-chocolate-day-my-madamji-and-a-primary-button-labeled-start-surprise-that-advances-to-slide-2",
+      "featureTitle": "Implement Slide 1 (Welcome) for the Chocolate Day page: display the message \"Happy Chocolate Day, my Madamji ❤️\" and a primary button labeled \"Start Surprise\" that advances to Slide 2.",
+      "files": [
+        "frontend/src/pages/ChocolateDayPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-slides-2-7-for-the-chocolate-day-page-with-the-exact-user-facing-text-and-a-matching-image-on-each-slide-and-include-a-next-button-fixed-placed-at-the-bottom-of-the-slide-for-slides-2-7-that-advances-to-the-next-slide",
+      "featureTitle": "Implement Slides 2–7 for the Chocolate Day page with the exact user-facing text and a matching image on each slide, and include a \"Next ➡️\" button fixed/placed at the bottom of the slide for Slides 2–7 that advances to the next slide.",
+      "files": [
+        "frontend/src/pages/ChocolateDayPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-slide-8-final-for-the-chocolate-day-page-display-the-message-stay-tuned-one-more-surprise-and-render-heart-icons-multiple-hearts-on-the-slide-do-not-show-the-next-button-on-this-final-slide",
+      "featureTitle": "Implement Slide 8 (Final) for the Chocolate Day page: display the message \"STAY TUNED, one more surprise\" and render heart icons (multiple hearts) on the slide; do not show the \"Next ➡️\" button on this final slide.",
+      "files": [
+        "frontend/src/pages/ChocolateDayPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-romantic-ui-theme-for-the-chocolate-day-page-using-a-light-pink-soft-red-background-large-stylish-fonts-for-the-slide-messages-and-a-consistent-layout-that-keeps-the-main-message-prominent-and-the-slide-image-clearly-visible",
+      "featureTitle": "Apply a romantic UI theme for the Chocolate Day page using a light pink/soft red background, large stylish fonts for the slide messages, and a consistent layout that keeps the main message prominent and the slide image clearly visible.",
+      "files": [
+        "frontend/src/pages/ChocolateDayPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-wire-the-application-entry-to-show-the-chocolate-day-page-as-the-main-rendered-view-in-the-react-app-replacing-the-current-valentine-only-view-keeping-the-app-single-page-with-no-routing-required",
+      "featureTitle": "Wire the application entry to show the Chocolate Day page as the main rendered view in the React app (replacing the current Valentine-only view), keeping the app single-page with no routing required.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-required-chocolate-day-slide-images-as-static-assets-under-frontend-public-assets-generated-and-reference-them-directly-from-the-chocolate-day-page-no-backend-fetching",
+      "featureTitle": "Add the required Chocolate Day slide images as static assets under frontend/public/assets/generated and reference them directly from the Chocolate Day page (no backend fetching).",
+      "files": [
+        "frontend/src/pages/ChocolateDayPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "backend/main.mo": "Empty Motoko canister actor with no methods.",
+  "feature_evidence.json": "JSON report mapping implemented Chocolate Day slideshow features to source files and components.",
+  "frontend-file-summaries.txt": "Plain-text JSON mapping of frontend file paths to short descriptions of their functionality.",
+  "frontend/index.css": "Tailwind base styles defining OKLCH color variables and theming tokens for light and dark modes.",
+  "frontend/index.html": "HTML root document loading the React app via main.tsx.",
+  "frontend/src/App.tsx": "Renders the ChocolateDayPage component as the sole application view.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages an authenticated or anonymous backend actor via React Query.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Internet Identity auth provider and hook managing identities, login state, and delegation handling.",
+  "frontend/src/index.css": "Tailwind-based global stylesheet defining a romantic pink theme and animation utilities.",
+  "frontend/src/main.tsx": "React entrypoint setting up QueryClient and InternetIdentityProvider before rendering App.",
+  "frontend/src/pages/ChocolateDayPage.tsx": "React component implementing an 8‑slide Chocolate Day experience with images, themed UI, and sequential navigation.",
+  "frontend/src/pages/ValentinePage.tsx": "Interactive Valentine page with Yes/No buttons where the No button randomly repositions, and accepting shows a celebratory meme and message.",
+  "frontend/tailwind.config.js": "Tailwind config extending theme colors, animations, and container settings, including custom romantic color palette.",
+  "project_state.json": "Metadata describing project state, requirements, features, images, and architectural notes for the romantic Valentine app."
+}

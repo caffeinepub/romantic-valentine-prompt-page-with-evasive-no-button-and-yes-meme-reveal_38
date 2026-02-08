@@ -1,0 +1,7 @@
+{
+  "frontend/src/App.tsx": "Main app component that renders the ChocolateDayPage as the sole view with no routing or navigation.",
+  "frontend/src/pages/ValentinePage.tsx": "Interactive Valentine's Day proposal page with an evasive \"No\" button that repositions on hover/touch and a \"Yes\" button that reveals a celebratory meme image with the message \"I knew it you choose me\"; includes floating heart animations and romantic styling.",
+  "frontend/src/index.css": "Global styles with custom OKLCH romantic pink/white color system, floating heart animations, and heartbeat keyframes for the Valentine theme.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with romantic color palette tokens (romantic-primary, romantic-light, etc.) mapped to CSS variables for consistent theming.",
+  "frontend/src/pages/ChocolateDayPage.tsx": "Interactive Chocolate Day slideshow with 8 sequential slides controlled by a numeric state index, featuring romantic messages paired with chocolate-themed images, a Start Surprise button on the welcome slide, Next buttons on slides 1-6, and a final slide with multiple animated heart icons."
+}

@@ -1,2 +1,3 @@
-# romantic-valentine-prompt-page-with-evasive-no-button-and-yes-meme-reveal_38
-Exported from Caffeine project: Chocolate Day Streamlit surprise slideshow app
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

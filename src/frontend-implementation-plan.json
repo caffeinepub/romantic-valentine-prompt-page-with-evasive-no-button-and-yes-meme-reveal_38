@@ -1,0 +1,150 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Chocolate Day surprise slideshow single-page experience",
+  "requirements": [
+    {
+      "id": "REQ-7",
+      "summary": "Create a new Chocolate Day single-page counter-driven slideshow (8 slides) controlled by one numeric state and advanced sequentially by button clicks.",
+      "acceptanceCriteria": [
+        "The UI renders exactly one slide at a time based on a single numeric state value (e.g., slide index).",
+        "Advancing the state shows the next slide in sequence, with no ability to skip ahead except by repeatedly clicking the advance button.",
+        "The slideshow contains 8 slides in the exact order specified in subsequent requirements."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ChocolateDayPage.tsx",
+          "operation": "create",
+          "description": "Create the Chocolate Day slideshow page implementing a single numeric slide index state (8 total) and sequential advance logic; ensure only one slide is rendered per index and that users can only progress by clicking the single advance control available on the current slide."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Implement Slide 1 (Welcome) with the exact message and a primary Start Surprise button that advances to Slide 2.",
+      "acceptanceCriteria": [
+        "On initial load, the Chocolate Day page shows the Slide 1 message and a \"Start Surprise\" button.",
+        "Clicking \"Start Surprise\" advances to Slide 2."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ChocolateDayPage.tsx",
+          "operation": "modify",
+          "description": "Implement Slide 1 content with exact text \"Happy Chocolate Day, my Madamji ❤️\" and a primary button labeled \"Start Surprise\" that advances the slide index to Slide 2. Use the shadcn-ui Button component to provide the primary button styling and behavior; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Implement Slides 2–7 with exact text, matching images, and a bottom Next ➡️ button that advances sequentially through Slide 8.",
+      "acceptanceCriteria": [
+        "Slide 2 shows text \"Hey my ❤️\" and the Lotte Choco Pie image, plus a bottom \"Next ➡️\" button that advances to Slide 3.",
+        "Slide 3 shows text \"You make my heart go (Skip a beat)\" and the KitKat image, plus a bottom \"Next ➡️\" button that advances to Slide 4.",
+        "Slide 4 shows text \"My mind gets FUSE when I see you\" and the Cadbury Fuse image, plus a bottom \"Next ➡️\" button that advances to Slide 5.",
+        "Slide 5 shows text \"You are true GEMS of my life\" and the Cadbury Gems image, plus a bottom \"Next ➡️\" button that advances to Slide 6.",
+        "Slide 6 shows text \"I give you 5 Star for being there for me\" and the 5 Star image, plus a bottom \"Next ➡️\" button that advances to Slide 7.",
+        "Slide 7 shows text \"I ate ur chocolate otw... Happy Chocolate Day!\" and a cute bears eating chocolate image, plus a bottom \"Next ➡️\" button that advances to Slide 8."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ChocolateDayPage.tsx",
+          "operation": "modify",
+          "description": "Implement Slides 2–7 with the exact provided strings and their matching static images, and render a \"Next ➡️\" button placed at the bottom of each slide that increments the slide index by 1. Use the shadcn-ui Button component to provide consistent button styling/behavior; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Implement Slide 8 final message with multiple heart icons and no Next button.",
+      "acceptanceCriteria": [
+        "Slide 8 displays the exact text \"STAY TUNED, one more surprise\".",
+        "Slide 8 includes multiple heart icons rendered visually on the page.",
+        "There is no \"Next ➡️\" button visible on Slide 8."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ChocolateDayPage.tsx",
+          "operation": "modify",
+          "description": "Implement Slide 8 with the exact text \"STAY TUNED, one more surprise\", render multiple heart icons (e.g., via lucide-react Heart) on the slide, and ensure the \"Next ➡️\" button is not rendered on this final slide."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Apply a romantic UI theme with light pink/soft red background, large stylish message typography, and a consistent, readable slide layout across devices.",
+      "acceptanceCriteria": [
+        "All slides use a light pink/soft red romantic background (can be a gradient) consistent across the experience.",
+        "Slide message typography is noticeably larger than body text and visually styled (e.g., bold/semibold with clear hierarchy).",
+        "Each slide shows the text and image without overlap, and both remain readable/visible on common mobile and desktop viewport sizes."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ChocolateDayPage.tsx",
+          "operation": "modify",
+          "description": "Apply a consistent romantic layout and styling for all slides using the existing Tailwind romantic color tokens (e.g., romantic light/primary) with a light pink/soft red background, prominent large message typography, and a responsive structure that keeps message and image clearly visible without overlap on mobile and desktop."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Show the Chocolate Day page as the main single-page view (no routing), replacing the Valentine-only view as the default render.",
+      "acceptanceCriteria": [
+        "Running the frontend displays the Chocolate Day slideshow experience as the main view.",
+        "No additional routes are required to access the Chocolate Day experience."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Replace the current default render of ValentinePage with ChocolateDayPage so the app loads directly into the Chocolate Day slideshow without adding routing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Add required Chocolate Day slide images as static assets under frontend/public/assets/generated and reference them directly from the Chocolate Day page without backend fetching.",
+      "acceptanceCriteria": [
+        "All Chocolate Day slide images exist under frontend/public/assets/generated.",
+        "The Chocolate Day page references the images via \"/assets/generated/...\" paths.",
+        "No network calls to the backend are used to load these images."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/chocolate-lotte-choco-pie.dim_1024x768.png",
+          "operation": "create",
+          "description": "Add the generated static image asset for Slide 2 at frontend/public/assets/generated/chocolate-lotte-choco-pie.dim_1024x768.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/chocolate-kitkat.dim_1024x768.png",
+          "operation": "create",
+          "description": "Add the generated static image asset for Slide 3 at frontend/public/assets/generated/chocolate-kitkat.dim_1024x768.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/chocolate-cadbury-fuse.dim_1024x768.png",
+          "operation": "create",
+          "description": "Add the generated static image asset for Slide 4 at frontend/public/assets/generated/chocolate-cadbury-fuse.dim_1024x768.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/chocolate-cadbury-gems.dim_1024x768.png",
+          "operation": "create",
+          "description": "Add the generated static image asset for Slide 5 at frontend/public/assets/generated/chocolate-cadbury-gems.dim_1024x768.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/chocolate-5-star.dim_1024x768.png",
+          "operation": "create",
+          "description": "Add the generated static image asset for Slide 6 at frontend/public/assets/generated/chocolate-5-star.dim_1024x768.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/cute-bears-eating-chocolate.dim_1024x768.png",
+          "operation": "create",
+          "description": "Add the generated static image asset for Slide 7 at frontend/public/assets/generated/cute-bears-eating-chocolate.dim_1024x768.png."
+        },
+        {
+          "path": "frontend/src/pages/ChocolateDayPage.tsx",
+          "operation": "modify",
+          "description": "Reference slide images using direct static paths under /assets/generated/ (no backend calls), specifically: /assets/generated/chocolate-lotte-choco-pie.dim_1024x768.png, /assets/generated/chocolate-kitkat.dim_1024x768.png, /assets/generated/chocolate-cadbury-fuse.dim_1024x768.png, /assets/generated/chocolate-cadbury-gems.dim_1024x768.png, /assets/generated/chocolate-5-star.dim_1024x768.png, /assets/generated/cute-bears-eating-chocolate.dim_1024x768.png."
+        }
+      ]
+    }
+  ]
+}
